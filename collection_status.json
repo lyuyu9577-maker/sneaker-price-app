@@ -1,13 +1,13 @@
 {
-  "finished_at": "2026-12-02T01:24:49+08:00",
-  "new_observations": 179,
+  "finished_at": "2026-12-03T06:44:36+08:00",
+  "new_observations": 182,
   "results": [
     {
       "query": "Jordan 1 Low",
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:41+08:00",
+      "checked_at": "2026-12-03T06:44:24+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
@@ -15,15 +15,15 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:41+08:00",
+      "checked_at": "2026-12-03T06:44:24+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Dunk+Low?viewport=desktop"
     },
     {
-      "query": "Jordan 1 Low",
+      "query": "Dunk Low",
       "platform": "PChome",
       "status": "ok",
-      "count": 32,
-      "checked_at": "2026-12-02T01:24:43+08:00",
+      "count": 31,
+      "checked_at": "2026-12-03T06:44:26+08:00",
       "message": ""
     },
     {
@@ -31,71 +31,71 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:43+08:00",
+      "checked_at": "2026-12-03T06:44:26+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Air+Force+1?viewport=desktop"
     },
     {
-      "query": "Dunk Low",
+      "query": "Jordan 1 Low",
       "platform": "PChome",
       "status": "ok",
-      "count": 30,
-      "checked_at": "2026-12-02T01:24:43+08:00",
+      "count": 33,
+      "checked_at": "2026-12-03T06:44:27+08:00",
       "message": ""
+    },
+    {
+      "query": "Adidas Samba",
+      "platform": "momo購物網",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-03T06:44:27+08:00",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Adidas+Samba?viewport=desktop"
     },
     {
       "query": "Air Force 1",
       "platform": "PChome",
       "status": "ok",
       "count": 36,
-      "checked_at": "2026-12-02T01:24:43+08:00",
+      "checked_at": "2026-12-03T06:44:27+08:00",
       "message": ""
-    },
-    {
-      "query": "Adidas Samba",
-      "platform": "momo購物網",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-02T01:24:43+08:00",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Adidas+Samba?viewport=desktop"
     },
     {
       "query": "New Balance 530",
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:43+08:00",
+      "checked_at": "2026-12-03T06:44:27+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+530?viewport=desktop"
+    },
+    {
+      "query": "New Balance 530",
+      "platform": "PChome",
+      "status": "ok",
+      "count": 19,
+      "checked_at": "2026-12-03T06:44:28+08:00",
+      "message": ""
+    },
+    {
+      "query": "New Balance 9060",
+      "platform": "momo購物網",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-03T06:44:28+08:00",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+9060?viewport=desktop"
     },
     {
       "query": "Adidas Samba",
       "platform": "PChome",
       "status": "ok",
       "count": 34,
-      "checked_at": "2026-12-02T01:24:44+08:00",
+      "checked_at": "2026-12-03T06:44:28+08:00",
       "message": ""
-    },
-    {
-      "query": "New Balance 9060",
-      "platform": "momo購物網",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-02T01:24:44+08:00",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+9060?viewport=desktop"
     },
     {
       "query": "New Balance 9060",
       "platform": "PChome",
       "status": "ok",
       "count": 21,
-      "checked_at": "2026-12-02T01:24:44+08:00",
-      "message": ""
-    },
-    {
-      "query": "New Balance 530",
-      "platform": "PChome",
-      "status": "ok",
-      "count": 18,
-      "checked_at": "2026-12-02T01:24:44+08:00",
+      "checked_at": "2026-12-03T06:44:29+08:00",
       "message": ""
     },
     {
@@ -103,7 +103,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:29+08:00",
       "message": "",
       "product_id": "DXAXFC-A900JT1O2"
     },
@@ -112,7 +112,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:29+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/IM0557-001?viewport=desktop"
     },
     {
@@ -120,7 +120,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:29+08:00",
       "message": "",
       "product_id": "DXAX29-A900JV6BY"
     },
@@ -129,7 +129,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:29+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
@@ -137,7 +137,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:30+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Kobe+6?viewport=desktop"
     },
     {
@@ -145,42 +145,51 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:45+08:00",
+      "checked_at": "2026-12-03T06:44:30+08:00",
       "message": "",
-      "product_id": "DXAX7T-A900KB06A"
-    },
-    {
-      "query": "Adidas Samba",
-      "platform": "PChome",
-      "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-02T01:24:46+08:00",
-      "message": "",
-      "product_id": "DXAX69-A900IWZ9L"
-    },
-    {
-      "query": "FQ3548-001",
-      "platform": "momo購物網",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-02T01:24:46+08:00",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/FQ3548-001?viewport=desktop"
+      "product_id": "DXAX69-A900J143L"
     },
     {
       "query": "Jordan 1 Low",
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:46+08:00",
+      "checked_at": "2026-12-03T06:44:31+08:00",
       "message": "",
-      "product_id": "DXAX69-A900J143L"
+      "product_id": "DXAX7T-A900KB06A"
+    },
+    {
+      "query": "FQ3548-001",
+      "platform": "momo購物網",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-03T06:44:31+08:00",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/FQ3548-001?viewport=desktop"
+    },
+    {
+      "query": "Adidas Samba",
+      "platform": "PChome",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-03T06:44:31+08:00",
+      "message": "",
+      "product_id": "DXAX69-A900IWZ9L"
+    },
+    {
+      "query": "Jordan 1 Low",
+      "platform": "PChome",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-03T06:44:32+08:00",
+      "message": "",
+      "product_id": "DXAX69-A900K03K4"
     },
     {
       "query": "DC0774-105",
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:47+08:00",
+      "checked_at": "2026-12-03T06:44:32+08:00",
       "message": "",
       "product_id": "DXAX2J-A900GI4NJ"
     },
@@ -189,18 +198,9 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-02T01:24:47+08:00",
+      "checked_at": "2026-12-03T06:44:34+08:00",
       "message": "",
       "product_id": "DXAX69-A900JTSW8"
-    },
-    {
-      "query": "Jordan 1 Low",
-      "platform": "PChome",
-      "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-02T01:24:47+08:00",
-      "message": "",
-      "product_id": "DXAX69-A900K03K4"
     }
   ]
 }
