@@ -1,13 +1,13 @@
 {
-  "finished_at": "2026-12-10T23:23:53+08:00",
-  "new_observations": 178,
+  "finished_at": "2026-12-12T00:25:05+08:00",
+  "new_observations": 171,
   "results": [
     {
       "query": "個人追蹤清單",
       "platform": "Supabase",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:45+08:00",
+      "checked_at": "2026-12-12T00:24:59+08:00",
       "message": "ConnectionError: HTTPSConnectionPool(host='bnuiywmffejhxgefbqaz.supabase.co', port=443): Max retries exceeded with url: /rest/v1/personal_watchlist?select=user_id%2Cplatform%2Cproduct_id%2Cquery%2C"
     },
     {
@@ -15,7 +15,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:45+08:00",
+      "checked_at": "2026-12-12T00:24:59+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
@@ -23,15 +23,23 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:45+08:00",
+      "checked_at": "2026-12-12T00:24:59+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Dunk+Low?viewport=desktop"
     },
     {
       "query": "Jordan 1 Low",
       "platform": "PChome",
       "status": "ok",
-      "count": 31,
-      "checked_at": "2026-12-10T23:23:47+08:00",
+      "count": 33,
+      "checked_at": "2026-12-12T00:25:01+08:00",
+      "message": ""
+    },
+    {
+      "query": "Air Force 1",
+      "platform": "PChome",
+      "status": "ok",
+      "count": 36,
+      "checked_at": "2026-12-12T00:25:01+08:00",
       "message": ""
     },
     {
@@ -39,7 +47,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:47+08:00",
+      "checked_at": "2026-12-12T00:25:01+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Air+Force+1?viewport=desktop"
     },
     {
@@ -47,15 +55,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 28,
-      "checked_at": "2026-12-10T23:23:48+08:00",
-      "message": ""
-    },
-    {
-      "query": "Air Force 1",
-      "platform": "PChome",
-      "status": "ok",
-      "count": 37,
-      "checked_at": "2026-12-10T23:23:48+08:00",
+      "checked_at": "2026-12-12T00:25:01+08:00",
       "message": ""
     },
     {
@@ -63,7 +63,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:48+08:00",
+      "checked_at": "2026-12-12T00:25:01+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Adidas+Samba?viewport=desktop"
     },
     {
@@ -71,15 +71,15 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:48+08:00",
+      "checked_at": "2026-12-12T00:25:01+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+530?viewport=desktop"
     },
     {
-      "query": "New Balance 9060",
+      "query": "Adidas Samba",
       "platform": "PChome",
       "status": "ok",
-      "count": 22,
-      "checked_at": "2026-12-10T23:23:49+08:00",
+      "count": 35,
+      "checked_at": "2026-12-12T00:25:02+08:00",
       "message": ""
     },
     {
@@ -87,23 +87,23 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:49+08:00",
+      "checked_at": "2026-12-12T00:25:02+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+9060?viewport=desktop"
     },
     {
-      "query": "Adidas Samba",
+      "query": "New Balance 9060",
       "platform": "PChome",
       "status": "ok",
-      "count": 35,
-      "checked_at": "2026-12-10T23:23:49+08:00",
+      "count": 18,
+      "checked_at": "2026-12-12T00:25:02+08:00",
       "message": ""
     },
     {
       "query": "New Balance 530",
       "platform": "PChome",
       "status": "ok",
-      "count": 21,
-      "checked_at": "2026-12-10T23:23:50+08:00",
+      "count": 17,
+      "checked_at": "2026-12-12T00:25:03+08:00",
       "message": ""
     },
     {
@@ -111,7 +111,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-10T23:23:50+08:00",
+      "checked_at": "2026-12-12T00:25:03+08:00",
       "message": "",
       "product_id": "DXAXFC-A900JT1O2"
     },
@@ -120,7 +120,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:50+08:00",
+      "checked_at": "2026-12-12T00:25:03+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/IM0557-001?viewport=desktop"
     },
     {
@@ -128,7 +128,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-10T23:23:51+08:00",
+      "checked_at": "2026-12-12T00:25:04+08:00",
       "message": "",
       "product_id": "DXAX29-A900JV6BY"
     },
@@ -137,7 +137,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-10T23:23:51+08:00",
+      "checked_at": "2026-12-12T00:25:04+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
@@ -145,7 +145,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-10T23:23:52+08:00",
+      "checked_at": "2026-12-12T00:25:04+08:00",
       "message": "",
       "product_id": "DXAX69-A900J143L"
     },
@@ -154,7 +154,7 @@
       "platform": "PChome",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-10T23:23:52+08:00",
+      "checked_at": "2026-12-12T00:25:04+08:00",
       "message": "",
       "product_id": "DXAX7T-A900KB06A"
     }
