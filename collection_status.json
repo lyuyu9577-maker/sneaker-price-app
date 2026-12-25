@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-24T15:27:21+08:00",
+  "finished_at": "2026-12-25T15:40:31+08:00",
   "new_observations": 0,
   "results": [
     {
@@ -7,7 +7,7 @@
       "platform": "Supabase",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:17+08:00",
+      "checked_at": "2026-12-25T15:40:25+08:00",
       "message": "ConnectionError: HTTPSConnectionPool(host='bnuiywmffejhxgefbqaz.supabase.co', port=443): Max retries exceeded with url: /rest/v1/personal_watchlist?select=user_id%2Cplatform%2Cproduct_id%2Cquery%2C"
     },
     {
@@ -15,7 +15,7 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:17+08:00",
+      "checked_at": "2026-12-25T15:40:26+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
@@ -23,15 +23,23 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:17+08:00",
+      "checked_at": "2026-12-25T15:40:26+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Dunk+Low?viewport=desktop"
+    },
+    {
+      "query": "Jordan 1 Low",
+      "platform": "PChome",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-25T15:40:27+08:00",
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Jordan+1+Low&page=1&sort=sale%2Fdc"
     },
     {
       "query": "Dunk Low",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:18+08:00",
+      "checked_at": "2026-12-25T15:40:27+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Dunk+Low&page=1&sort=sale%2Fdc"
     },
     {
@@ -39,23 +47,15 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:18+08:00",
+      "checked_at": "2026-12-25T15:40:27+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Air+Force+1?viewport=desktop"
-    },
-    {
-      "query": "Jordan 1 Low",
-      "platform": "PChome",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-24T15:27:18+08:00",
-      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Jordan+1+Low&page=1&sort=sale%2Fdc"
     },
     {
       "query": "Adidas Samba",
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:18+08:00",
+      "checked_at": "2026-12-25T15:40:27+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Adidas+Samba?viewport=desktop"
     },
     {
@@ -63,7 +63,7 @@
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
+      "checked_at": "2026-12-25T15:40:27+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Air+Force+1&page=1&sort=sale%2Fdc"
     },
     {
@@ -71,23 +71,23 @@
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
+      "checked_at": "2026-12-25T15:40:27+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+530?viewport=desktop"
     },
     {
-      "query": "Adidas Samba",
+      "query": "New Balance 9060",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
-      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Adidas+Samba&page=1&sort=sale%2Fdc"
+      "checked_at": "2026-12-25T15:40:28+08:00",
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=New+Balance+9060&page=1&sort=sale%2Fdc"
     },
     {
       "query": "New Balance 9060",
       "platform": "momo購物網",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
+      "checked_at": "2026-12-25T15:40:28+08:00",
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/New+Balance+9060?viewport=desktop"
     },
     {
@@ -95,63 +95,63 @@
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
+      "checked_at": "2026-12-25T15:40:28+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=New+Balance+530&page=1&sort=sale%2Fdc"
     },
     {
-      "query": "New Balance 9060",
+      "query": "Adidas Samba",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:19+08:00",
-      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=New+Balance+9060&page=1&sort=sale%2Fdc"
-    },
-    {
-      "query": "Jordan 1 Low",
-      "platform": "PChome",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
-      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Jordan+1+Low&page=1&sort=sale%2Fdc"
-    },
-    {
-      "query": "IM0557-001",
-      "platform": "momo購物網",
-      "status": "error",
-      "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/IM0557-001?viewport=desktop"
+      "checked_at": "2026-12-25T15:40:28+08:00",
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Adidas+Samba&page=1&sort=sale%2Fdc"
     },
     {
       "query": "Kobe 6",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
+      "checked_at": "2026-12-25T15:40:29+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Kobe+6&page=1&sort=sale%2Fdc"
     },
     {
       "query": "Jordan 1 Low",
-      "platform": "momo購物網",
+      "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
+      "checked_at": "2026-12-25T15:40:29+08:00",
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Jordan+1+Low&page=1&sort=sale%2Fdc"
     },
     {
       "query": "IM0557-001",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
+      "checked_at": "2026-12-25T15:40:29+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=IM0557-001&page=1&sort=sale%2Fdc"
+    },
+    {
+      "query": "IM0557-001",
+      "platform": "momo購物網",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-25T15:40:29+08:00",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/IM0557-001?viewport=desktop"
+    },
+    {
+      "query": "Jordan 1 Low",
+      "platform": "momo購物網",
+      "status": "error",
+      "count": 0,
+      "checked_at": "2026-12-25T15:40:29+08:00",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.momoshop.com.tw/search/Jordan+1+Low?viewport=desktop"
     },
     {
       "query": "Jordan 1 Low",
       "platform": "PChome",
       "status": "error",
       "count": 0,
-      "checked_at": "2026-12-24T15:27:20+08:00",
+      "checked_at": "2026-12-25T15:40:30+08:00",
       "message": "HTTPError: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=Jordan+1+Low&page=1&sort=sale%2Fdc"
     }
   ]
